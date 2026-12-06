@@ -1,12 +1,12 @@
 {
- "t": "2026-12-06T12:30:00.762Z",
+ "t": "2026-12-06T12:40:00.966Z",
  "event_mode": false,
  "files": [
-  "data/2026/12/06/123000.json.gz"
+  "data/2026/12/06/124000.json.gz"
  ],
  "ok": {
   "quidax_book": true,
-  "quidax_tickers": true,
+  "quidax_tickers": false,
   "quidax_trades": true,
   "luno_book": true,
   "luno_tickers": true,
@@ -14,6 +14,12 @@
   "busha": true,
   "binance_btc": true,
   "polymarket_books": true,
-  "kalshi": true
+  "kalshi": true,
+  "p2p_okx": true,
+  "p2p_bitget": true,
+  "p2p_mexc": true,
+  "p2p_htx": true,
+  "cngn_pools": true,
+  "polymarket_event": true
  }
 }
