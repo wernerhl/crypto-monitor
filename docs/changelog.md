@@ -721,3 +721,28 @@ going, so a trend being bought read as a fragility warning.
   in the live scorecard (15 resolved, forward Brier 0.144 vs base-rate 0.160, skill +10%);
   `docs/notes/postmortem_2026-09-run.md` records the facts, the model-vs-analyst split, the outcome
   and the changes. No threshold changed, Φ's definition unchanged, no trigger added.
+
+## 2026-12-06 — the red scheduled runs fixed (#41, which replays #38 of 5 November)
+* **daily** had been red on every run since at least 27 November (and on 24 of 30 in October); the
+  freshness gate failed on `proposals`, which has been stale since 23 November because Snapshot returns no rows on days without an active proposal. A source table that
+  names its fetch step and grants `upstream_grace_hours` now reads `upstream_stale`. It is shown as
+  behind, and it fails the job only when its last fetch failed or is past budget and grace (`proposals`,
+  `btc_chain`). The dispatched daily run of 6 December passed its gate.
+* **hourly** was red on mornings: `vol_state` had a 30 h budget, but its parent `prices_daily` is
+  refreshed by the daily job, which GitHub starts hours late. The budget is now 54 h, the same as the parent.
+* **weekly** had been red every Sunday since late September. The archive push was rejected because
+  `raw-2026-09.tar` (208 MB) and `raw-2026-10.tar` (156 MB) were over GitHub's 100 MB limit, and the
+  weekly outputs were discarded each time, so `screens`, `universe`, `tier_history`, the factor
+  tables, `screen_ic` and the studies stayed at 22–28 September. Rotation now writes parts of at most
+  90 MB and never rewrites a tar; a failed rotation restores every moved file; a rotation or size
+  failure no longer skips deploy or the freshness gate. The dispatched weekly run of 6 December
+  rotated 4,084 raw files into `data-archive` and rebuilt the weekly tables; its one red check is the
+  repository size (below).
+* **ci**: `ruff format` applied to the 11 files it had rejected since 19 September.
+* Still open: the repository is 9.7 GB on GitHub (6.8 GB on 5 November) because every hourly commit
+  rewrites the processed parquet, so the weekly size check stays red until generated data leaves
+  `main` (the `marketmonitoring` plan in portfolio-tournament, `docs/MIGRATION.md`). GitHub delivered
+  1 to 5 of the 24 hourly runs a day from 6 November to 6 December. The scheduler Worker in
+  portfolio-tournament (`scheduler/worker`) dispatches this repository's jobs once it is deployed with a
+  token for both repositories. The Mac collector has been silent since 17 September (`liq_coverage`).
+  `long_short` is runner-blocked (Binance HTTP 451) and has been stale since 13 October.
