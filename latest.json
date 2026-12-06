@@ -1,13 +1,13 @@
 {
- "t": "2026-12-06T13:20:01.180Z",
+ "t": "2026-12-06T13:30:00.812Z",
  "event_mode": false,
  "files": [
-  "data/2026/12/06/132001.json.gz"
+  "data/2026/12/06/133000.json.gz"
  ],
  "ok": {
   "quidax_book": true,
   "quidax_tickers": true,
-  "quidax_trades": false,
+  "quidax_trades": true,
   "luno_book": true,
   "luno_tickers": true,
   "luno_trades": true,
