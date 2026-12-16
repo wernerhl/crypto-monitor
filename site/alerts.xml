@@ -1,50 +1,52 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel>
 <title>crypto-monitor alerts</title><link>https://wernerhl.github.io/crypto-monitor/</link><description>Rule firings, venue-limit breaches and datasets unavailable for more than one run. Each item is a condition, opened when it appears and closed when it clears.</description>
-<lastBuildDate>Tue, 15 Dec 2026 16:42:32 +0000</lastBuildDate>
-<item><title>Freshness: 22 table(s) stale in the daily job [ACTIVE]</title><link>https://wernerhl.github.io/crypto-monitor/status.html</link><guid isPermaLink="false">freshness:daily@202612142219</guid><pubDate>Mon, 14 Dec 2026 22:19:20 +0000</pubDate><description>Tables owned by the daily job that breach config/freshness.yaml (age over budget, or a derived table lagging its parent):
+<lastBuildDate>Wed, 16 Dec 2026 08:00:23 +0000</lastBuildDate>
+<item><title>Freshness: 2 table(s) stale in the weekly job [ACTIVE]</title><link>https://wernerhl.github.io/crypto-monitor/status.html</link><guid isPermaLink="false">freshness:weekly@202612160800</guid><pubDate>Wed, 16 Dec 2026 08:00:23 +0000</pubDate><description>Tables owned by the weekly job that breach config/freshness.yaml (age over budget, or a derived table lagging its parent):
 
-- book_risk: stale — last data 2026-12-14 00:00 UTC, 41 h old against a 30 h budget (daily)
-- category_members: stale — last data 2026-12-14 00:00 UTC, 41 h old against a 30 h budget (daily)
-- cliff_calendar: stale — last data 2026-12-13 14:39 UTC, 50 h old against a 30 h budget (daily)
-- cliffs: stale — last data 2026-12-14 00:00 UTC, 41 h old against a 30 h budget (daily)
-- dilution: stale — last data 2026-12-14 00:00 UTC, 41 h old against a 30 h budget (daily)
-- esp: stale — last data 2026-12-14 00:00 UTC, 41 h old against a 30 h budget (daily)
-- event_strip: stale — last data 2026-12-14 00:00 UTC, 41 h old against a 30 h budget (daily)
-- hit_rates: stale — last data 2026-12-14 00:00 UTC, 41 h old against a 30 h budget (daily)
-- markets: stale — last data 2026-12-14 00:00 UTC, 41 h old against a 30 h budget (daily)
-- onchain: stale — last data 2026-12-13 00:00 UTC, 65 h old against a 54 h budget (daily)
-- prices_daily: stale — last data 2026-12-13 00:00 UTC, 65 h old against a 54 h budget (daily)
-- proposals: stale — last data 2026-12-13 14:38 UTC, 50 h old against a 30 h budget (daily)
-- stablecoin_growth: stale — last data 2026-12-14 00:00 UTC, 41 h old against a 30 h budget (daily)
-- stablecoin_total: stale — last data 2026-12-14 00:00 UTC, 41 h old against a 30 h budget (daily)
-- stablecoins: stale — last data 2026-12-14 00:00 UTC, 41 h old against a 30 h budget (daily)
-- venue_listings: stale — last data 2026-12-13 14:35 UTC, 50 h old against a 30 h budget (daily)
-- venue_scores: stale — last data 2026-12-14 00:00 UTC, 41 h old against a 30 h budget (daily)
-- borrow_rates: stale — last data 2026-12-14 00:00 UTC, 41 h old against a 30 h budget (daily)
-- exchange_fees: stale — last data 2026-12-14 00:00 UTC, 41 h old against a 30 h budget (daily)
-- exchange_fundamentals: stale — last data 2026-12-14 00:00 UTC, 41 h old against a 30 h budget (daily)
-- resistance_model: stale — last data 2026-12-14 00:00 UTC, 41 h old against a 30 h budget (daily)
-- trend_state: stale — last data 2026-12-14 00:00 UTC, 41 h old against a 30 h budget (daily)
+- factor_betas: stale — last data 2026-12-08 00:00 UTC, 200 h old against a 192 h budget (weekly)
+- factor_returns: stale — last data 2026-12-08 00:00 UTC, 200 h old against a 192 h budget (weekly)
+
+The site still publishes the freshest available data; this names what is behind. Status page: the per-job status_*.json.</description></item>
+<item><title>Freshness: 24 table(s) stale in the daily job [ACTIVE]</title><link>https://wernerhl.github.io/crypto-monitor/status.html</link><guid isPermaLink="false">freshness:daily@202612142219</guid><pubDate>Mon, 14 Dec 2026 22:19:20 +0000</pubDate><description>Tables owned by the daily job that breach config/freshness.yaml (age over budget, or a derived table lagging its parent):
+
+- book_risk: stale — last data 2026-12-14 00:00 UTC, 56 h old against a 30 h budget (daily)
+- btc_chain: stale — last data 2026-12-10 00:00 UTC, 152 h old against a 54 h budget (daily)
+- category_members: stale — last data 2026-12-14 00:00 UTC, 56 h old against a 30 h budget (daily)
+- cliff_calendar: stale — last data 2026-12-13 14:39 UTC, 65 h old against a 30 h budget (daily)
+- cliffs: stale — last data 2026-12-14 00:00 UTC, 56 h old against a 30 h budget (daily)
+- dilution: stale — last data 2026-12-14 00:00 UTC, 56 h old against a 30 h budget (daily)
+- esp: stale — last data 2026-12-14 00:00 UTC, 56 h old against a 30 h budget (daily)
+- eth_staking: stale — last data 2026-12-14 00:00 UTC, 56 h old against a 54 h budget (daily)
+- event_strip: stale — last data 2026-12-14 00:00 UTC, 56 h old against a 30 h budget (daily)
+- hit_rates: stale — last data 2026-12-14 00:00 UTC, 56 h old against a 30 h budget (daily)
+- markets: stale — last data 2026-12-14 00:00 UTC, 56 h old against a 30 h budget (daily)
+- onchain: stale — last data 2026-12-13 00:00 UTC, 80 h old against a 54 h budget (daily)
+- prices_daily: stale — last data 2026-12-13 00:00 UTC, 80 h old against a 54 h budget (daily)
+- proposals: stale — last data 2026-12-13 14:38 UTC, 65 h old against a 30 h budget (daily)
+- stablecoin_growth: stale — last data 2026-12-14 00:00 UTC, 56 h old against a 30 h budget (daily)
+- stablecoin_total: stale — last data 2026-12-14 00:00 UTC, 56 h old against a 30 h budget (daily)
+- stablecoins: stale — last data 2026-12-14 00:00 UTC, 56 h old against a 30 h budget (daily)
+- venue_listings: stale — last data 2026-12-13 14:35 UTC, 65 h old against a 30 h budget (daily)
+- venue_scores: stale — last data 2026-12-14 00:00 UTC, 56 h old against a 30 h budget (daily)
+- borrow_rates: stale — last data 2026-12-14 00:00 UTC, 56 h old against a 30 h budget (daily)
+- exchange_fees: stale — last data 2026-12-14 00:00 UTC, 56 h old against a 30 h budget (daily)
+- exchange_fundamentals: stale — last data 2026-12-14 00:00 UTC, 56 h old against a 30 h budget (daily)
+- resistance_model: stale — last data 2026-12-14 00:00 UTC, 56 h old against a 30 h budget (daily)
+- trend_state: stale — last data 2026-12-14 00:00 UTC, 56 h old against a 30 h budget (daily)
 
 The site still publishes the freshest available data; this names what is behind. Status page: the per-job status_*.json.</description></item>
 <item><title>Freshness: 3 table(s) stale in the hourly job [ACTIVE]</title><link>https://wernerhl.github.io/crypto-monitor/status.html</link><guid isPermaLink="false">freshness:hourly@202612142219</guid><pubDate>Mon, 14 Dec 2026 22:19:20 +0000</pubDate><description>Tables owned by the hourly job that breach config/freshness.yaml (age over budget, or a derived table lagging its parent):
 
-- fragility_series: stale — last data 2026-12-14 00:00 UTC, 41 h old against a 30 h budget (daily)
-- vol_state: stale — last data 2026-12-13 00:00 UTC, 65 h old against a 54 h budget (daily)
-- vrp_history: stale — last data 2026-12-13 00:00 UTC, 65 h old against a 30 h budget (daily)
+- fragility_series: stale — last data 2026-12-14 00:00 UTC, 56 h old against a 30 h budget (daily)
+- vol_state: stale — last data 2026-12-13 00:00 UTC, 80 h old against a 54 h budget (daily)
+- vrp_history: stale — last data 2026-12-13 00:00 UTC, 80 h old against a 30 h budget (daily)
 
 The site still publishes the freshest available data; this names what is behind. Status page: the per-job status_*.json.</description></item>
 <item><title>Collector silent: no binance coverage row for 7 h [ACTIVE]</title><link>https://wernerhl.github.io/crypto-monitor/#p-triggers</link><guid isPermaLink="false">collector:binance@202609171325</guid><pubDate>Thu, 17 Sep 2026 13:25:09 +0000</pubDate><description>Last liq_coverage hour for binance: 2026-09-17 06:00 UTC. The Mac collector (launchd agents, docs/runbook.md) has not committed a websocket envelope for this venue in more than three hours: the machine slept, the agent died, or its clone is stuck on a rebase. Coverage holes are shown, never interpolated.</description></item>
 <item><title>Collector silent: no bybit coverage row for 7 h [ACTIVE]</title><link>https://wernerhl.github.io/crypto-monitor/#p-triggers</link><guid isPermaLink="false">collector:bybit@202609171325</guid><pubDate>Thu, 17 Sep 2026 13:25:09 +0000</pubDate><description>Last liq_coverage hour for bybit: 2026-09-17 06:00 UTC. The Mac collector (launchd agents, docs/runbook.md) has not committed a websocket envelope for this venue in more than three hours: the machine slept, the agent died, or its clone is stuck on a rebase. Coverage holes are shown, never interpolated.</description></item>
 <item><title>Venue limit breached on the example book: binance [ACTIVE]</title><link>https://wernerhl.github.io/crypto-monitor/#p-venue</link><guid isPermaLink="false">venue:binance@202609080715</guid><pubDate>Tue, 08 Sep 2026 07:15:32 +0000</pubDate><description>Exposure 35.0% of NAV against a limit of 10.0% (grade C). The book is the illustrative one in config/book.yaml.</description></item>
 <item><title>Low-score venue aggregate above its limit (example book) [ACTIVE]</title><link>https://wernerhl.github.io/crypto-monitor/#p-venue</link><guid isPermaLink="false">venue:low-score-aggregate@202609080715</guid><pubDate>Tue, 08 Sep 2026 07:15:32 +0000</pubDate><description>Low-score venues hold 40.0% of NAV against a limit of 15.0%.</description></item>
-<item><title>Freshness: 2 table(s) stale in the weekly job [cleared 2026-12-14 05:00 UTC]</title><link>https://wernerhl.github.io/crypto-monitor/status.html</link><guid isPermaLink="false">freshness:weekly@202612090230</guid><pubDate>Wed, 09 Dec 2026 02:30:51 +0000</pubDate><description>Tables owned by the weekly job that breach config/freshness.yaml (age over budget, or a derived table lagging its parent):
-
-- factor_betas: stale — last data 2026-12-01 00:00 UTC, 301 h old against a 192 h budget (weekly)
-- factor_returns: stale — last data 2026-12-01 00:00 UTC, 301 h old against a 192 h budget (weekly)
-
-The site still publishes the freshest available data; this names what is behind. Status page: the per-job status_*.json.</description></item>
 <item><title>Rule 4.2 firing on BTC [cleared 2026-11-15 21:42 UTC]</title><link>https://wernerhl.github.io/crypto-monitor/#p-triggers</link><guid isPermaLink="false">rule:4.2:BTC@202611151701</guid><pubDate>Sun, 15 Nov 2026 17:01:04 +0000</pubDate><description>Evaluated 2026-11-15 17:00 UTC. Inputs: {"z_fr": -2.0552889663308807, "oi_change_5d": -0.21432446445684816, "long_liq_24h_pctile": 0.9577464788732394}. Thresholds: {"z_fr_max": -2.0, "oi_drop_5d_min": 0.2, "long_liq_24h_percentile_min": 0.95}. Pre-committed action per docs/indicators.md; nothing here is a forecast.</description></item>
 <item><title>Rule 4.1 firing on ZEC [cleared 2026-11-08 21:06 UTC]</title><link>https://wernerhl.github.io/crypto-monitor/#p-triggers</link><guid isPermaLink="false">rule:4.1:ZEC@202611081012</guid><pubDate>Sun, 08 Nov 2026 10:12:23 +0000</pubDate><description>Evaluated 2026-11-08 17:02 UTC. Inputs: {"z_fr": 2.5255098519558805, "oi_rel_pctile": 0.9333333333333333, "lambda_minus_2": 48868029.24997286, "depth_2pct": 18838206.241716124, "lambda_over_depth": 2.5940914237236354}. Thresholds: {"z_fr_min": 2.0, "oi_rel_percentile_min": 0.9, "lambda_over_depth_min": 1.0}. Pre-committed action per docs/indicators.md; nothing here is a forecast.</description></item>
 <item><title>Rule 4.1 firing on ETH [cleared 2026-10-07 08:35 UTC]</title><link>https://wernerhl.github.io/crypto-monitor/#p-triggers</link><guid isPermaLink="false">rule:4.1:ETH@202610070127</guid><pubDate>Wed, 07 Oct 2026 01:27:54 +0000</pubDate><description>Evaluated 2026-10-07 01:27 UTC. Inputs: {"z_fr": 2.7536149051898873, "oi_rel_pctile": 0.9888888888888889, "lambda_minus_2": 147644846.39386556, "depth_2pct": 139959644.37038103, "lambda_over_depth": 1.0549101282591635}. Thresholds: {"z_fr_min": 2.0, "oi_rel_percentile_min": 0.9, "lambda_over_depth_min": 1.0}. Pre-committed action per docs/indicators.md; nothing here is a forecast.</description></item>
