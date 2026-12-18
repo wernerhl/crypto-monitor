@@ -1,46 +1,46 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel>
 <title>crypto-monitor alerts</title><link>https://wernerhl.github.io/crypto-monitor/</link><description>Rule firings, venue-limit breaches and datasets unavailable for more than one run. Each item is a condition, opened when it appears and closed when it clears.</description>
-<lastBuildDate>Thu, 17 Dec 2026 23:33:15 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 05:04:11 +0000</lastBuildDate>
 <item><title>Freshness: 2 table(s) stale in the weekly job [ACTIVE]</title><link>https://wernerhl.github.io/crypto-monitor/status.html</link><guid isPermaLink="false">freshness:weekly@202612160800</guid><pubDate>Wed, 16 Dec 2026 08:00:23 +0000</pubDate><description>Tables owned by the weekly job that breach config/freshness.yaml (age over budget, or a derived table lagging its parent):
 
-- factor_betas: stale — last data 2026-12-08 00:00 UTC, 240 h old against a 192 h budget (weekly)
-- factor_returns: stale — last data 2026-12-08 00:00 UTC, 240 h old against a 192 h budget (weekly)
+- factor_betas: stale — last data 2026-12-08 00:00 UTC, 245 h old against a 192 h budget (weekly)
+- factor_returns: stale — last data 2026-12-08 00:00 UTC, 245 h old against a 192 h budget (weekly)
 
 The site still publishes the freshest available data; this names what is behind. Status page: the per-job status_*.json.</description></item>
 <item><title>Freshness: 24 table(s) stale in the daily job [ACTIVE]</title><link>https://wernerhl.github.io/crypto-monitor/status.html</link><guid isPermaLink="false">freshness:daily@202612142219</guid><pubDate>Mon, 14 Dec 2026 22:19:20 +0000</pubDate><description>Tables owned by the daily job that breach config/freshness.yaml (age over budget, or a derived table lagging its parent):
 
-- book_risk: stale — last data 2026-12-14 00:00 UTC, 96 h old against a 30 h budget (daily)
-- btc_chain: stale — last data 2026-12-10 00:00 UTC, 192 h old against a 54 h budget (daily)
-- category_members: stale — last data 2026-12-14 00:00 UTC, 96 h old against a 30 h budget (daily)
-- cliff_calendar: stale — last data 2026-12-13 14:39 UTC, 105 h old against a 30 h budget (daily)
-- cliffs: stale — last data 2026-12-14 00:00 UTC, 96 h old against a 30 h budget (daily)
-- dilution: stale — last data 2026-12-14 00:00 UTC, 96 h old against a 30 h budget (daily)
-- esp: stale — last data 2026-12-14 00:00 UTC, 96 h old against a 30 h budget (daily)
-- eth_staking: stale — last data 2026-12-14 00:00 UTC, 96 h old against a 54 h budget (daily)
-- event_strip: stale — last data 2026-12-14 00:00 UTC, 96 h old against a 30 h budget (daily)
-- hit_rates: stale — last data 2026-12-14 00:00 UTC, 96 h old against a 30 h budget (daily)
-- markets: stale — last data 2026-12-14 00:00 UTC, 96 h old against a 30 h budget (daily)
-- onchain: stale — last data 2026-12-13 00:00 UTC, 120 h old against a 54 h budget (daily)
-- prices_daily: stale — last data 2026-12-13 00:00 UTC, 120 h old against a 54 h budget (daily)
-- proposals: stale — last data 2026-12-13 14:38 UTC, 105 h old against a 30 h budget (daily)
-- stablecoin_growth: stale — last data 2026-12-14 00:00 UTC, 96 h old against a 30 h budget (daily)
-- stablecoin_total: stale — last data 2026-12-14 00:00 UTC, 96 h old against a 30 h budget (daily)
-- stablecoins: stale — last data 2026-12-14 00:00 UTC, 96 h old against a 30 h budget (daily)
-- venue_listings: stale — last data 2026-12-13 14:35 UTC, 105 h old against a 30 h budget (daily)
-- venue_scores: stale — last data 2026-12-14 00:00 UTC, 96 h old against a 30 h budget (daily)
-- borrow_rates: stale — last data 2026-12-14 00:00 UTC, 96 h old against a 30 h budget (daily)
-- exchange_fees: stale — last data 2026-12-14 00:00 UTC, 96 h old against a 30 h budget (daily)
-- exchange_fundamentals: stale — last data 2026-12-14 00:00 UTC, 96 h old against a 30 h budget (daily)
-- resistance_model: stale — last data 2026-12-14 00:00 UTC, 96 h old against a 30 h budget (daily)
-- trend_state: stale — last data 2026-12-14 00:00 UTC, 96 h old against a 30 h budget (daily)
+- book_risk: stale — last data 2026-12-14 00:00 UTC, 101 h old against a 30 h budget (daily)
+- btc_chain: stale — last data 2026-12-10 00:00 UTC, 197 h old against a 54 h budget (daily)
+- category_members: stale — last data 2026-12-14 00:00 UTC, 101 h old against a 30 h budget (daily)
+- cliff_calendar: stale — last data 2026-12-13 14:39 UTC, 110 h old against a 30 h budget (daily)
+- cliffs: stale — last data 2026-12-14 00:00 UTC, 101 h old against a 30 h budget (daily)
+- dilution: stale — last data 2026-12-14 00:00 UTC, 101 h old against a 30 h budget (daily)
+- esp: stale — last data 2026-12-14 00:00 UTC, 101 h old against a 30 h budget (daily)
+- eth_staking: stale — last data 2026-12-14 00:00 UTC, 101 h old against a 54 h budget (daily)
+- event_strip: stale — last data 2026-12-14 00:00 UTC, 101 h old against a 30 h budget (daily)
+- hit_rates: stale — last data 2026-12-14 00:00 UTC, 101 h old against a 30 h budget (daily)
+- markets: stale — last data 2026-12-14 00:00 UTC, 101 h old against a 30 h budget (daily)
+- onchain: stale — last data 2026-12-13 00:00 UTC, 125 h old against a 54 h budget (daily)
+- prices_daily: stale — last data 2026-12-13 00:00 UTC, 125 h old against a 54 h budget (daily)
+- proposals: stale — last data 2026-12-13 14:38 UTC, 110 h old against a 30 h budget (daily)
+- stablecoin_growth: stale — last data 2026-12-14 00:00 UTC, 101 h old against a 30 h budget (daily)
+- stablecoin_total: stale — last data 2026-12-14 00:00 UTC, 101 h old against a 30 h budget (daily)
+- stablecoins: stale — last data 2026-12-14 00:00 UTC, 101 h old against a 30 h budget (daily)
+- venue_listings: stale — last data 2026-12-13 14:35 UTC, 110 h old against a 30 h budget (daily)
+- venue_scores: stale — last data 2026-12-14 00:00 UTC, 101 h old against a 30 h budget (daily)
+- borrow_rates: stale — last data 2026-12-14 00:00 UTC, 101 h old against a 30 h budget (daily)
+- exchange_fees: stale — last data 2026-12-14 00:00 UTC, 101 h old against a 30 h budget (daily)
+- exchange_fundamentals: stale — last data 2026-12-14 00:00 UTC, 101 h old against a 30 h budget (daily)
+- resistance_model: stale — last data 2026-12-14 00:00 UTC, 101 h old against a 30 h budget (daily)
+- trend_state: stale — last data 2026-12-14 00:00 UTC, 101 h old against a 30 h budget (daily)
 
 The site still publishes the freshest available data; this names what is behind. Status page: the per-job status_*.json.</description></item>
 <item><title>Freshness: 3 table(s) stale in the hourly job [ACTIVE]</title><link>https://wernerhl.github.io/crypto-monitor/status.html</link><guid isPermaLink="false">freshness:hourly@202612142219</guid><pubDate>Mon, 14 Dec 2026 22:19:20 +0000</pubDate><description>Tables owned by the hourly job that breach config/freshness.yaml (age over budget, or a derived table lagging its parent):
 
-- fragility_series: stale — last data 2026-12-14 00:00 UTC, 96 h old against a 30 h budget (daily)
-- vol_state: stale — last data 2026-12-13 00:00 UTC, 120 h old against a 54 h budget (daily)
-- vrp_history: stale — last data 2026-12-13 00:00 UTC, 120 h old against a 30 h budget (daily)
+- fragility_series: stale — last data 2026-12-14 00:00 UTC, 101 h old against a 30 h budget (daily)
+- vol_state: stale — last data 2026-12-13 00:00 UTC, 125 h old against a 54 h budget (daily)
+- vrp_history: stale — last data 2026-12-13 00:00 UTC, 125 h old against a 30 h budget (daily)
 
 The site still publishes the freshest available data; this names what is behind. Status page: the per-job status_*.json.</description></item>
 <item><title>Collector silent: no binance coverage row for 7 h [ACTIVE]</title><link>https://wernerhl.github.io/crypto-monitor/#p-triggers</link><guid isPermaLink="false">collector:binance@202609171325</guid><pubDate>Thu, 17 Sep 2026 13:25:09 +0000</pubDate><description>Last liq_coverage hour for binance: 2026-09-17 06:00 UTC. The Mac collector (launchd agents, docs/runbook.md) has not committed a websocket envelope for this venue in more than three hours: the machine slept, the agent died, or its clone is stuck on a rebase. Coverage holes are shown, never interpolated.</description></item>
