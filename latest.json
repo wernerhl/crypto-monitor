@@ -1,8 +1,8 @@
 {
- "t": "2026-12-20T09:40:01.038Z",
+ "t": "2026-12-20T09:50:00.636Z",
  "event_mode": false,
  "files": [
-  "data/2026/12/20/094001.json.gz"
+  "data/2026/12/20/095000.json.gz"
  ],
  "ok": {
   "quidax_book": true,
