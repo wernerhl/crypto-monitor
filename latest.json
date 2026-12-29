@@ -1,8 +1,8 @@
 {
- "t": "2026-12-29T17:30:00.389Z",
+ "t": "2026-12-29T17:40:00.473Z",
  "event_mode": false,
  "files": [
-  "data/2026/12/29/173000.json.gz"
+  "data/2026/12/29/174000.json.gz"
  ],
  "ok": {
   "quidax_book": false,
@@ -14,12 +14,6 @@
   "busha": true,
   "binance_btc": true,
   "polymarket_books": true,
-  "kalshi": true,
-  "p2p_okx": true,
-  "p2p_bitget": true,
-  "p2p_mexc": true,
-  "p2p_htx": true,
-  "cngn_pools": true,
-  "polymarket_event": true
+  "kalshi": true
  }
 }
